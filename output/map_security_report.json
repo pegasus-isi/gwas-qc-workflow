@@ -1,0 +1,37 @@
+{
+  "total_variants": 500,
+  "valid_variants": 495,
+  "invalid_variants": 5,
+  "invalid_details": [
+    {
+      "line": 109,
+      "snp": "rs10108",
+      "allele1": "X",
+      "allele2": "G"
+    },
+    {
+      "line": 291,
+      "snp": "rs10290",
+      "allele1": "X",
+      "allele2": "G"
+    },
+    {
+      "line": 449,
+      "snp": "rs10448",
+      "allele1": "A",
+      "allele2": "Z"
+    },
+    {
+      "line": 468,
+      "snp": "rs10467",
+      "allele1": "X",
+      "allele2": "G"
+    },
+    {
+      "line": 483,
+      "snp": "rs10482",
+      "allele1": "1",
+      "allele2": "2"
+    }
+  ]
+}

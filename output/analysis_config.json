@@ -1,0 +1,8 @@
+{
+  "type": "analysis",
+  "n_pca_samples": 92,
+  "concordant_ancestry": 90,
+  "validated_samples": 90,
+  "pca_components": 20,
+  "ancestry_method": "PCA_projection"
+}

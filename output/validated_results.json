@@ -1,0 +1,639 @@
+{
+  "total_expert": 90,
+  "total_multiethnic": 92,
+  "overlap": 90,
+  "concordant": 90,
+  "discordant": 0,
+  "samples": [
+    {
+      "FID": "FAM0001",
+      "IID": "IND0001",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0003",
+      "IID": "IND0003",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0004",
+      "IID": "IND0004",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0005",
+      "IID": "IND0005",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0006",
+      "IID": "IND0006",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0007",
+      "IID": "IND0007",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0008",
+      "IID": "IND0008",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0009",
+      "IID": "IND0009",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0011",
+      "IID": "IND0011",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0012",
+      "IID": "IND0012",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0013",
+      "IID": "IND0013",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0014",
+      "IID": "IND0014",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0015",
+      "IID": "IND0015",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0016",
+      "IID": "IND0016",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0017",
+      "IID": "IND0017",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0018",
+      "IID": "IND0018",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0019",
+      "IID": "IND0019",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0020",
+      "IID": "IND0020",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0021",
+      "IID": "IND0021",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0022",
+      "IID": "IND0022",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0023",
+      "IID": "IND0023",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0024",
+      "IID": "IND0024",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0025",
+      "IID": "IND0025",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0026",
+      "IID": "IND0026",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0027",
+      "IID": "IND0027",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0028",
+      "IID": "IND0028",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0029",
+      "IID": "IND0029",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0030",
+      "IID": "IND0030",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0031",
+      "IID": "IND0031",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0032",
+      "IID": "IND0032",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0033",
+      "IID": "IND0033",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0034",
+      "IID": "IND0034",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0035",
+      "IID": "IND0035",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0036",
+      "IID": "IND0036",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0037",
+      "IID": "IND0037",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0038",
+      "IID": "IND0038",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0039",
+      "IID": "IND0039",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0040",
+      "IID": "IND0040",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0041",
+      "IID": "IND0041",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0044",
+      "IID": "IND0044",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0045",
+      "IID": "IND0045",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0046",
+      "IID": "IND0046",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0047",
+      "IID": "IND0047",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0048",
+      "IID": "IND0048",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0049",
+      "IID": "IND0049",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0050",
+      "IID": "IND0050",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0052",
+      "IID": "IND0052",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0053",
+      "IID": "IND0053",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0054",
+      "IID": "IND0054",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0055",
+      "IID": "IND0055",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0056",
+      "IID": "IND0056",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0057",
+      "IID": "IND0057",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0058",
+      "IID": "IND0058",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0059",
+      "IID": "IND0059",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0060",
+      "IID": "IND0060",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0061",
+      "IID": "IND0061",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0062",
+      "IID": "IND0062",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0063",
+      "IID": "IND0063",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0064",
+      "IID": "IND0064",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0065",
+      "IID": "IND0065",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0067",
+      "IID": "IND0067",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0068",
+      "IID": "IND0068",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0069",
+      "IID": "IND0069",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0070",
+      "IID": "IND0070",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0072",
+      "IID": "IND0072",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0073",
+      "IID": "IND0073",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0075",
+      "IID": "IND0075",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0076",
+      "IID": "IND0076",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0077",
+      "IID": "IND0077",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0078",
+      "IID": "IND0078",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0080",
+      "IID": "IND0080",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0081",
+      "IID": "IND0081",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0082",
+      "IID": "IND0082",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0083",
+      "IID": "IND0083",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0084",
+      "IID": "IND0084",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0085",
+      "IID": "IND0085",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0086",
+      "IID": "IND0086",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0087",
+      "IID": "IND0087",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0088",
+      "IID": "IND0088",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0089",
+      "IID": "IND0089",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0090",
+      "IID": "IND0090",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0091",
+      "IID": "IND0091",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0093",
+      "IID": "IND0093",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0094",
+      "IID": "IND0094",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0095",
+      "IID": "IND0095",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0096",
+      "IID": "IND0096",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0097",
+      "IID": "IND0097",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0098",
+      "IID": "IND0098",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0099",
+      "IID": "IND0099",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    },
+    {
+      "FID": "FAM0100",
+      "IID": "IND0100",
+      "expert_group": "unassigned",
+      "multiethnic_group": "unassigned",
+      "concordant": true
+    }
+  ]
+}

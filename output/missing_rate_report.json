@@ -1,0 +1,10 @@
+{
+  "threshold": 0.95,
+  "max_missing_rate": 0.050000000000000044,
+  "total_samples": 100,
+  "samples_passing": 95,
+  "samples_failing": 5,
+  "total_snps": 500,
+  "snps_passing": 482,
+  "snps_failing": 18
+}

@@ -1,0 +1,10 @@
+{
+  "mean_heterozygosity": 0.5165590204115836,
+  "sd_heterozygosity": 0.040119505953945124,
+  "sd_threshold": 3.0,
+  "lower_bound": 0.39620050254974826,
+  "upper_bound": 0.636917538273419,
+  "total_samples": 95,
+  "outliers": 3,
+  "non_outliers": 92
+}

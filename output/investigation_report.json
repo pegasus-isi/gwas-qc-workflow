@@ -1,0 +1,15 @@
+{
+  "n_variants": 500,
+  "n_samples": 100,
+  "preprocess_steps": [
+    {
+      "step": "list_duplicate_vars",
+      "returncode": 0
+    },
+    {
+      "step": "make_bed",
+      "returncode": 0
+    }
+  ],
+  "flags": []
+}

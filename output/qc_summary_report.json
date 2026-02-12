@@ -1,0 +1,34 @@
+{
+  "pipeline": "GWAS QC",
+  "final_samples": 92,
+  "final_variants": 500,
+  "qc_steps": {
+    "missing_rate": {
+      "threshold": 0.95,
+      "snps_removed": 18,
+      "samples_removed": 5
+    },
+    "heterozygosity": {
+      "mean": 0.5165590204115836,
+      "sd": 0.040119505953945124,
+      "outliers_removed": 3
+    },
+    "ancestry": {
+      "total_samples": 92,
+      "pcs_computed": 20
+    },
+    "validation": {
+      "concordant": 90,
+      "discordant": 0
+    }
+  },
+  "configs_generated": [
+    "gwas_config.json",
+    "analysis_config.json"
+  ],
+  "output_files": [
+    "postqc.bed",
+    "postqc.bim",
+    "postqc.fam"
+  ]
+}
