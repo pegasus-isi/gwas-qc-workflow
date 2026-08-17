@@ -121,6 +121,9 @@ The generated data includes specific scenarios that exercise each QC step:
 ### Run Workflow with Test Data
 
 ```bash
+# Build the container first (details under Setup below)
+apptainer build Apptainer/GWAS_QC_Container.sif Apptainer/GWAS_QC_Container.def
+
 # Generate test data
 python3 generate_test_data.py
 
@@ -183,12 +186,50 @@ gwas-qc-workflow/
 
 ## Setup
 
-### 1. Build the Docker Container
+### 1. Build the Container
 
 ```bash
 cd gwas-qc-workflow
-docker build -t username/gwas-qc:latest -f Docker/GWAS_QC_Dockerfile .
+apptainer build Apptainer/GWAS_QC_Container.sif Apptainer/GWAS_QC_Container.def
+
+# Verify
+apptainer exec Apptainer/GWAS_QC_Container.sif plink --version
 ```
+
+No registry push — Pegasus stages the `.sif` like any other input file, and
+`workflow_generator.py` looks for `Apptainer/GWAS_QC_Container.sif` by default
+(override with `--container-sif`).
+
+This image is **x86_64-only**: it installs the `plink_linux_x86_64` release, so a
+`.sif` built on aarch64 would contain a `plink` binary that cannot execute. And
+Apptainer cannot build on macOS at all — build on an x86_64 Linux host. See
+[`APPTAINER.md`](APPTAINER.md). The legacy `Docker/GWAS_QC_Dockerfile` is kept as a fallback.
+
+<details>
+<summary>Optional: publish the image to ghcr.io</summary>
+
+Useful for sharing one build across a team or citing an immutable artifact. Needs a
+GitHub token with `write:packages`.
+
+```bash
+echo "$GHCR_TOKEN" | apptainer registry login --username <github-user> \
+    --password-stdin oras://ghcr.io
+
+TAG=$(git rev-parse --short HEAD)
+apptainer push Apptainer/GWAS_QC_Container.sif \
+    oras://ghcr.io/pegasus-isi/gwas-qc-workflow:$TAG
+
+# On the submit host, pull back to the path the generator expects
+apptainer pull Apptainer/GWAS_QC_Container.sif \
+    oras://ghcr.io/pegasus-isi/gwas-qc-workflow:$TAG
+```
+
+Do **not** put the `oras://` URL in the transformation catalog — Pegasus supports
+`docker://`, `shub://`, `library://`, `shifter://` and `file://`, not `oras://`.
+Treat ghcr.io as a distribution channel and keep staging the local `.sif`. Details in
+[`APPTAINER.md`](APPTAINER.md).
+
+</details>
 
 ### 2. Prepare Input Data
 
