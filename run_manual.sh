@@ -4,7 +4,7 @@
 # Tests each pipeline step locally before running with Pegasus.
 #
 # Usage:
-#   ./run_manual.sh [--use-docker] [--skip-download]
+#   ./run_manual.sh [--use-container] [--skip-download]
 #
 
 set -euo pipefail
@@ -12,16 +12,16 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TEST_DATA_DIR="${SCRIPT_DIR}/test_data"
 OUTPUT_DIR="${SCRIPT_DIR}/test_output"
-CONTAINER_IMAGE="username/gwas-qc:latest"
+CONTAINER_SIF="${CONTAINER_SIF:-Apptainer/GWAS_QC_Container.sif}"
 
 # Parse arguments
-USE_DOCKER=false
+USE_CONTAINER=false
 SKIP_DOWNLOAD=false
 
 while [[ $# -gt 0 ]]; do
     case $1 in
-        --use-docker)
-            USE_DOCKER=true
+        --use-container)
+            USE_CONTAINER=true
             shift
             ;;
         --skip-download)
@@ -30,7 +30,7 @@ while [[ $# -gt 0 ]]; do
             ;;
         *)
             echo "Unknown argument: $1"
-            echo "Usage: $0 [--use-docker] [--skip-download]"
+            echo "Usage: $0 [--use-container] [--skip-download]"
             exit 1
             ;;
     esac
@@ -49,14 +49,14 @@ log_warning() { echo -e "${YELLOW}[WARNING]${NC} $1"; }
 log_error()   { echo -e "${RED}[ERROR]${NC} $1"; }
 log_step()    { echo ""; echo -e "${GREEN}========================================${NC}"; echo -e "${GREEN}STEP: $1${NC}"; echo -e "${GREEN}========================================${NC}"; }
 
-# Docker runner
+# Apptainer runner. --bind replaces docker's -v, --pwd replaces -w.
 run_cmd() {
-    if [ "$USE_DOCKER" = true ]; then
-        docker run --rm \
-            -v "${TEST_DATA_DIR}:/data" \
-            -v "${OUTPUT_DIR}:/output" \
-            -w /output \
-            "${CONTAINER_IMAGE}" \
+    if [ "$USE_CONTAINER" = true ]; then
+        apptainer exec \
+            --bind "${TEST_DATA_DIR}:/data" \
+            --bind "${OUTPUT_DIR}:/output" \
+            --pwd /output \
+            "${SCRIPT_DIR}/${CONTAINER_SIF}" \
             "$@"
     else
         "$@"
@@ -69,7 +69,7 @@ echo "  GWAS QC Workflow Manual Test"
 echo "=============================================="
 echo ""
 echo "Configuration:"
-echo "  Use Docker:    ${USE_DOCKER}"
+echo "  Use container: ${USE_CONTAINER}"
 echo "  Skip Download: ${SKIP_DOWNLOAD}"
 echo "  Test Data Dir: ${TEST_DATA_DIR}"
 echo "  Output Dir:    ${OUTPUT_DIR}"
