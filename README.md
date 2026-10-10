@@ -134,17 +134,23 @@ python3 generate_test_data.py
     --fam data/test/test.fam \
     --map data/test/test.map \
     --ref-panel references/ref_panel.bed \
-    --output workflow.yml
+    --output workflow.yml \
+    -e condorpool          # plain HTCondor pool; or -s access-pegasus.yml
 
-# Submit
-pegasus-plan --submit -s condorpool -o local workflow.yml
+# Plan and submit (the generator prints this command; it never submits)
+pegasus-plan --dir submit -s condorpool -o local --output-dir "$PWD/output" --submit workflow.yml
 ```
+
+Or run every step, including submit and monitoring, from the notebook
+`GWAS-QC-Workflow.ipynb` (`jupyter lab GWAS-QC-Workflow.ipynb`). See
+[Sites](#sites) for hosted site catalogs.
 
 ## Directory Structure
 
 ```
 gwas-qc-workflow/
 ├── workflow_generator.py          # Pegasus workflow generator
+├── GWAS-QC-Workflow.ipynb         # Notebook: generate, plan, submit, monitor (imports the generator)
 ├── generate_test_data.py          # Synthetic test data generator
 ├── bin/
 │   ├── map_file_security.py       # Allele validation wrapper
@@ -268,34 +274,45 @@ Place reference panel files in `references/`:
 | `--call-rate-threshold` | `0.95` | Minimum call rate threshold |
 | `--het-sd-threshold` | `3.0` | SD threshold for het outlier detection |
 | `--container-sif` | `Apptainer/GWAS_QC_Container.sif` | Apptainer image, absolute or relative to the workflow directory |
-| `-e`, `--execution-site` | `condorpool` (`compute` with a hosted catalog) | Site to plan against |
-| `--site-style` | `auto` | `auto`: keep an existing `sites.yml` entry or hosted catalog, else add an HTCondor site; `condor`/`slurm`: (re)write the site; `none`: leave `sites.yml` alone |
-| `--queue`, `--project` | — | Batch partition and allocation account (Slurm) |
-| `--site-scratch` | `./work` | Slurm shared scratch visible to workers and the submit host |
-| `--site-profile`, `--tag-profile` | — | Extra profiles on the site or on tagged jobs; repeatable |
-| `--shared-filesystem` | `auto` | Read inputs directly from the submit host (on for Slurm, off for HTCondor) |
-| `--sites-yml` | `sites.yml` | Local site catalog |
+| `-s`, `--hosted-site-catalog` | (none; `~/.pegasusrc` if set) | [Hosted site catalog](https://github.com/pegasushub/pegasus-site-catalogs/tree/main/conf) to plan against, e.g. `access-pegasus.yml`, `unity.yml` |
+| `-e`, `--execution-site-name` | `compute` | Execution site name; `condorpool` on a plain HTCondor pool with no site catalog |
 | `-o`, `--output` | `workflow.yml` | Output workflow file |
 
 ### Sites
 
-The workflow names no scheduler: each job states cores, memory and a
-wall-clock runtime, and `custom_sites.py` writes `sites.yml` for the site.
-With no options it adds an HTCondor pool named `condorpool`. For a Slurm
-cluster:
+Jobs run on a site named `compute`, which a site catalog you choose defines —
+the [pegasus-gromacs](https://github.com/pegasus-isi/pegasus-gromacs) pattern.
+The generator writes no site catalog, because where jobs run depends on your
+resource provider and allocation, not on the workflow:
+
+- **A hosted site catalog** from
+  [pegasus-site-catalogs](https://github.com/pegasushub/pegasus-site-catalogs/tree/main/conf)
+  (`access-pegasus.yml`, `unity.yml`, `nersc-perlmutter.yml`, ...): pass
+  `-s <catalog>.yml`, or set it once for all workflows in `~/.pegasusrc`
+  together with your allocation (`env.RESOURCE_USERNAME`,
+  `env.RESOURCE_PROJECT`). Partitions and accounts come from the catalog.
+- **A plain HTCondor pool with no site catalog** (a FABRIC slice, a laptop):
+  generate with `-e condorpool`; Pegasus defines that site itself.
 
 ```bash
-./workflow_generator.py --bed ... --ref-panel ... \
-    -e compute --site-style slurm --queue cpu --project my_lab
-pegasus-plan --submit -s compute -o local workflow.yml
+./workflow_generator.py --bed data/test/test.bed ... --ref-panel references/ref_panel.bed -s access-pegasus.yml
+./workflow_generator.py --bed data/test/test.bed ... --ref-panel references/ref_panel.bed -e condorpool
 ```
 
-`custom_sites.py` also runs standalone (`./custom_sites.py --help`).
+The generator writes the workflow and catalogs and prints the `pegasus-plan`
+command; it does not submit. The notebook `GWAS-QC-Workflow.ipynb` runs the same generator
+class interactively — including a local HTCondor site catalog — and submits
+from an explicit cell.
+
+Where outputs land: `output/`. The notebook's local site catalog stages them
+there, and the printed plan command passes `--output-dir "$PWD/output"`
+(without it, `-e condorpool` or a hosted catalog, which define no `local`
+site, would leave them in Pegasus's default `wf-output/`).
 
 ### Submit Workflow
 
 ```bash
-pegasus-plan --submit -s condorpool -o local workflow.yml
+pegasus-plan --dir submit -s compute -o local --output-dir "$PWD/output" --submit workflow.yml
 ```
 
 ### Monitor Workflow
